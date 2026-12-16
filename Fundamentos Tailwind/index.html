@@ -5,13 +5,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tawilwind - Fundamentos</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./src/output.css">
 </head>
 
-<body class="">
-    <header>
-        <h1>Jefferson</h1>
-        <p>Enlaces de Jefferson</p>
+<body class="max-w-xl mx-auto
+border border-black
+min-h-dvh bg-linear-to-b from-black via-sky-950 to-gray-800">
+
+    <header class="text-white">
+        <img class="h-[50vh]text-white object-cover
+        mask-radial-at-center mask-radial-from-45% mask-radial-to-80%" src="./asset/Jefferson.png"
+            alt="Jefferson Leger">
+
+        <header class="flex flex-col justify-center items-center">
+            <span class="
+            text-sky-400 text-xl
+            font-mono px-3 py-1
+            border rounded-full shadow-sm flex items-center justify-center
+            bg-black/65
+            cursor-crosshair
+            ">
+                @jefferson
+                <svg class="ml-1 h-5 w-5 fill-current text-sky-400" viewBox="0 0 20 20" role="img"
+                    aria-label="Cuenta verificada">
+                    <use xlink:href="./asset/sprite.svg#verified" />
+                </svg>
+            </span>
+            <h1 class="text-3xl font-extrabold leading-tight mt-1">
+                Jefferson Leger
+            </h1>
+        </header>
+        <section class="flex gap-2 justify-center flex-wrap">
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl hover:scale-110 transition-transform"
+                href="#" target="_blank" aria-label="Kick" title="Ir a Kick @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 933 300" preserveAspectRatio="xMidYMid meet"
+                    class="bg-green-400 rounded-xl p-1">
+                    <use xlink:href="./asset/sprite.svg#kick" />
+                </svg>
+            </a>
+
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl hover:scale-110 transition-transform bg-linear-to-tr from-yellow-400 via-pink-500 to-purple-600"
+                href="#" target="_blank" aria-label="Instagram" title="Ir a Instagram @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 256 256" class="rounded-xl">
+                    <use xlink:href="./asset/sprite.svg#instagram" />
+                </svg>
+            </a>
+
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl hover:scale-110 transition-transform"
+                href="#" target="_blank" aria-label="Twitter" title="Ir a Twitter @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 1200 1227" class="rounded-xl bg-black p-1">
+                    <use xlink:href="./asset/sprite.svg#x" />
+                </svg>
+            </a>
+
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl hover:scale-110 transition-transform"
+                href="#" target="_blank" aria-label="YouTube" title="Ir a YouTube @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 256 180" class="rounded-xl">
+                    <use xlink:href="./asset/sprite.svg#youtube" />
+                </svg>
+            </a>
+
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl hover:scale-110 transition-transform"
+                href="#" target="_blank" aria-label="GitHub" title="Ir a GitHub @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 1024 1024" class="rounded-xl bg-[#24292f] p-1">
+                    <use xlink:href="./asset/sprite.svg#github" />
+                </svg>
+            </a>
+            <a class="w-12 h-12 flex items-center justify-center rounded-xl bg-white hover:scale-110 transition-transform"
+                href="#" target="_blank" aria-label="LinkedIn" title="Ir a LinkedIn @Jefferson">
+                <svg width="32" height="32" viewBox="0 0 256 256" class="rounded-xl p-1">
+                    <use xlink:href="./asset/sprite.svg#linkedin" />
+                </svg>
+            </a>
+        </section>
     </header>
     <main>
         Videos de Youtube
