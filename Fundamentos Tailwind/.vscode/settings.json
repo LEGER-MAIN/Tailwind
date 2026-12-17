@@ -1,0 +1,6 @@
+{
+    // Asociate Tailwind CSS with .css files for better syntax highlighting and IntelliSense
+    "files.associations": {
+        "*.css": "tailwindcss"
+    }
+}
