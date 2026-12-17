@@ -11,5 +11,8 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "@midudev/tailwind-animations": "^1.0.1"
   }
 }
